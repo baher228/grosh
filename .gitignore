@@ -8,3 +8,4 @@ dist/
 **/dist/
 /backend/data/feedback.json
 config.bat
+.env
